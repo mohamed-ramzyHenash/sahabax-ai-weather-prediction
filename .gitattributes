@@ -1,0 +1,2 @@
+# Exclude stylesheet from repository language statistics
+frontend/index.html linguist-documentation
