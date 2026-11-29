@@ -129,7 +129,7 @@ Frontend Prediction Interface
 ## 1. Clone Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/mohamed-ramzyHenash/sahabax-ai-weather-prediction.git
 cd SahabaX-AI
 ```
 
